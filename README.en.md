@@ -6,13 +6,15 @@
 
 **Judge the demand before writing the PRD.**
 
+It can also review an existing deliverable: what must the recipient do, does the evidence support delivery, and what happens if a critical step fails?
+
 I turned the core product-judgment methods from *Yu Jun's Product Methodology* into a demand-review workflow that an agent can execute directly.
 
 At its core is one question: **is this demand actually worth building?**
 
 It is an agent skill (`SKILL.md`) for product managers and AI agents to review a product idea, feature request, or requirement before writing the PRD. Install it with `npx skills add` (command below); it can be used with Claude Code, Codex, or other agent workflows that support skills.
 
-[中文](README.md) · [SKILL.md](SKILL.md) · [Examples](examples/) · [Methodology](references/yu-jun-methodology.md)
+[中文](README.md) · [SKILL.md](SKILL.md) · [Examples](examples/) · [Methodology](references/yu-jun-methodology.md) · [Evaluation](EVALUATION.md)
 
 ---
 
@@ -241,3 +243,5 @@ Apache-2.0 · [LICENSE](LICENSE)
 ---
 
 More from the author: [KeyPulse](https://github.com/Longfellow1/keypulse) (local memory layer for AI agents over MCP) · [CorpusFlow](https://github.com/Longfellow1/CorpusFlow) (corpus workbench for LLM fine-tuning and eval data)
+
+Usage review example: an administrator can export a file, but how does a visitor retrieve it? See [recipient handoff](examples/recipient-handoff.md). Proofreading or formatting alone does not call for product judgment.

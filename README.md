@@ -6,13 +6,15 @@
 
 **先判断需求，再写 PRD。**
 
+已有交付物也可以评：接收者拿到它要做什么？现有证据够不够支持交付？关键一步失败时还能怎么办？
+
 我把《俞军产品方法论》中的核心产品判断方法，转化成了 Agent 可以直接执行的需求评审流程。
 
 核心是回答一个问题：**这个需求到底值不值得做？**
 
 这是一个 Agent Skill（`SKILL.md`），供产品经理和 AI Agent 在写 PRD 之前评审需求或产品想法；通过 `npx skills add` 安装（命令见下方），可用于 Claude Code、Codex 或其他支持 Skill 的 Agent 工作流。
 
-[English](README.en.md) · [SKILL.md](SKILL.md) · [Examples](examples/) · [Methodology](references/yu-jun-methodology.md)
+[English](README.en.md) · [SKILL.md](SKILL.md) · [Examples](examples/) · [Methodology](references/yu-jun-methodology.md) · [Evaluation](EVALUATION.md)
 
 ---
 
@@ -241,3 +243,5 @@ Apache-2.0 · [LICENSE](LICENSE)
 ---
 
 作者的其他项目：[KeyPulse](https://github.com/Longfellow1/keypulse)（面向 AI Agent、经 MCP 提供的本地记忆层）· [CorpusFlow](https://github.com/Longfellow1/CorpusFlow)（面向 LLM 微调与评测数据的语料工作台）
+
+使用评审示例：管理员能导出文件，访客如何取件？见 [交付示例](examples/recipient-handoff.md)。纯文字润色或排版不触发产品判断。
