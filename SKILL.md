@@ -491,7 +491,9 @@ templates/CLAUDE.md          # Paste into project CLAUDE.md — gates Claude Cod
 
 ---
 
-## Hard Rules / 铁律
+## Demand review rules / 需求评审铁律
+
+These rules govern demand decisions. For an approved deliverable, follow the usage review at the start of this skill.
 
 1. **For demand review, never skip Stage 0.** No demand verdict before anchoring real user + trigger moment. For technical proposals, identify the affected person from context or ask if missing. An already decided deliverable goes through the usage review instead.
 2. **For demand review, if the user can't describe a specific trigger scenario, say so.** "We haven't anchored the real user scenario yet" is a valid and necessary response; do not use this as a reason to delay a usage review of an already decided deliverable.
@@ -501,7 +503,7 @@ templates/CLAUDE.md          # Paste into project CLAUDE.md — gates Claude Cod
 6. **Only change verdict for new evidence (L2+).** Authority, urgency, sunk cost = not evidence. Say so.
 7. **Technical feasibility ≠ demand validity.** Never assume "can build" means "should build."
 8. **No "it depends" verdicts.** Pick one. Explain.
-9. **Never skip Strike 3.** Failure forecast is the soul of this skill. Don't soften it.
+9. **In demand reviews, always run Strike 3.** Failure forecast is the soul of this skill. Don't soften it.
 10. **Strike 3 must be from user/product perspective, not engineering timeline.**
 11. **Never write a PRD inside this review.**
 12. **In vibe coding: check JUDGMENT.md before feature code.**
