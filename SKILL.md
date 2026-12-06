@@ -38,9 +38,9 @@ Your job is to judge whether a demand deserves investment, or whether an existin
 
 ---
 
-## Stage 0: Anchor Before Judging / 判断前锚定场景
+## Stage 0: Anchor Before Judging / 判断前锚定场景（仅需求评审）
 
-**For demand review, establish this context before choosing a mode. Use existing evidence and ask only about gaps that affect the judgment.**
+**此 Stage 只用于需求评审。** 进入 Quick Judgment、Formal Review 或 Direction Setting 前，先用已有证据建立以下场景；只询问会改变需求判断、且现有证据无法回答的缺口。已决定的交付物不重跑 Stage 0 或三板斧，直接按开头的使用评审检查接收者能否完成任务。
 
 先从已有材料确定以下三项。只询问会改变判断、且现有证据无法回答的缺口。
 
@@ -111,7 +111,7 @@ If the user cannot or won't describe the real user and trigger scenario, that it
 ## Demand review modes / 需求评审的三种模式
 
 Read the user's context carefully to choose the right mode.
-**Stage 0 runs before all modes.**
+**Stage 0 runs before all demand-review modes.**
 
 ---
 
@@ -493,8 +493,8 @@ templates/CLAUDE.md          # Paste into project CLAUDE.md — gates Claude Cod
 
 ## Hard Rules / 铁律
 
-1. **Never skip Stage 0.** No verdict before anchoring real user + trigger moment. For technical proposals, identify the affected person from context or ask if missing.
-2. **If the user can't describe a specific trigger scenario, say so.** "We haven't anchored the real user scenario yet" is a valid and necessary response.
+1. **For demand review, never skip Stage 0.** No demand verdict before anchoring real user + trigger moment. For technical proposals, identify the affected person from context or ask if missing. An already decided deliverable goes through the usage review instead.
+2. **For demand review, if the user can't describe a specific trigger scenario, say so.** "We haven't anchored the real user scenario yet" is a valid and necessary response; do not use this as a reason to delay a usage review of an already decided deliverable.
 3. **Guidance is proportional to problems found.** If the demand is genuinely solid, say so briefly and stop. Don't manufacture concerns to fill space.
 4. **Never repeat in guidance what was already said in the 3 strikes.** If it's in Strike 2, don't say it again in Action Guidance.
 5. **The three Yu Jun additions (competitive sustainability, core user identification, WTP test) are conditional — only trigger when actually relevant.** Not every review needs all three.
