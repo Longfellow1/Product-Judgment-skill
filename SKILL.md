@@ -1,7 +1,9 @@
 ---
 name: product-judgment
 description: |
-  A brutal-but-rational demand review skill for product managers and AI agents.
+  Decide whether a product idea or feature request is worth building before you write the PRD.
+  A brutal-but-rational demand review skill for product managers and AI agents
+  (PRD gate, fake-demand check, feature prioritization), based on Yu Jun's product methodology.
   Use this skill whenever the user wants to evaluate a product idea, feature request,
   or requirement — BEFORE writing a PRD or committing engineering resources.
   Triggers when users say things like: "我们想做X", "我有个产品想法", "帮我评审这个需求",

@@ -13,7 +13,7 @@ npx skills add Longfellow1/Product-Judgment-skill --skill product-judgment
 | skills.sh | Organic discovery via legitimate installs using Skills CLI | Check index after real installation; do not generate artificial installs |
 | Awesome Claude Skills (ComposioHQ) | Fork + PR, following CONTRIBUTING.md | Needs a tested real-world example and platform compatibility evidence |
 | Awesome Agent Skills (VoltAgent) | Fork + PR, following CONTRIBUTING.md | Wait until organic community adoption is demonstrable |
-| ClawHub | Separate publication and license review | Do not publish before verifying current license terms against Apache-2.0 |
+| ClawHub | Separate publication | Published; the ClawHub listing stays MIT-0 while this repository is Apache-2.0 (decided 2026-12-14) |
 | AgentSkill.sh | Use the marketplace's current submission UI | Verify exact account and indexing requirements before submitting |
 
 ## Evidence to prepare
