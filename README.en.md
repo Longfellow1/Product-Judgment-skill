@@ -6,8 +6,6 @@
 
 **Judge the demand before writing the PRD.**
 
-It can also review an existing deliverable: what must the recipient do, does the evidence support delivery, and what happens if a critical step fails?
-
 I turned the core product-judgment methods from *Yu Jun's Product Methodology* into a demand-review workflow that an agent can execute directly.
 
 At its core is one question: **is this demand actually worth building?**
@@ -129,7 +127,7 @@ No “it depends.” A verdict should change only when new evidence appears.
 
 ---
 
-## Three modes
+## Four modes
 
 ### Quick Judgment
 
@@ -157,6 +155,27 @@ It outputs `JUDGMENT.md`, preserving *why* a demand was approved, reframed, dela
 For situations where the direction is resisted, scope is expanding, or the current solution feels wrong but the next direction is unclear.
 
 The skill first identifies whether the resistance comes from evidence, communication, resources, or the direction itself, then recommends the next move.
+
+### Usage Review
+
+For when the demand is settled and a deliverable is about to be handed to someone else: what must the recipient do, does the evidence support delivery, and what happens if a critical step fails?
+
+> “An administrator can export the file. How does a visitor retrieve it?”
+
+→ [Recipient handoff example](examples/recipient-handoff.md). Proofreading or formatting alone does not call for product judgment.
+
+---
+
+## How it differs from PRD skills
+
+| | PRD writing / PRD review skills | Product Judgment |
+|---|---|---|
+| When | The PRD is being written or is done | Before the PRD |
+| Question answered | Is the document complete and clear? | Is this demand worth building? |
+| Output | PRD text or edit suggestions | A verdict, an evidence level and the next validation step |
+| Basis | Templates and checklists | User value equation, evidence levels, failure forecast |
+
+They chain well: run Product Judgment first, and write the PRD once the verdict is BUILD.
 
 ---
 
@@ -242,6 +261,4 @@ Apache-2.0 · [LICENSE](LICENSE)
 
 ---
 
-More from the author: [KeyPulse](https://github.com/Longfellow1/keypulse) (local memory layer for AI agents over MCP) · [CorpusFlow](https://github.com/Longfellow1/CorpusFlow) (corpus workbench for LLM fine-tuning and eval data)
-
-Usage review example: an administrator can export a file, but how does a visitor retrieve it? See [recipient handoff](examples/recipient-handoff.md). Proofreading or formatting alone does not call for product judgment.
+More from the author: [Penpal](https://github.com/Longfellow1/penpal) (the local memory all your AIs share, served over MCP to Claude Code, Codex and Cursor) · [CorpusFlow](https://github.com/Longfellow1/CorpusFlow) (corpus workbench for LLM fine-tuning and eval data)

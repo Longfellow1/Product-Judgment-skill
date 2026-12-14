@@ -6,7 +6,7 @@
 
 **先判断需求，再写 PRD。**
 
-已有交付物也可以评：接收者拿到它要做什么？现有证据够不够支持交付？关键一步失败时还能怎么办？
+> **English:** A Claude Code / Codex agent skill that reviews a product idea or feature request before you write the PRD, and returns a verdict: BUILD, VALIDATE FIRST, DE-SCOPE, REFRAME or KILL. [Full English README](README.en.md)
 
 我把《俞军产品方法论》中的核心产品判断方法，转化成了 Agent 可以直接执行的需求评审流程。
 
@@ -129,7 +129,7 @@ KILL             终止
 
 ---
 
-## 三种使用方式
+## 四种使用方式
 
 ### Quick Judgment · 快审
 
@@ -157,6 +157,27 @@ python scripts/demand-check.py --feature "AI会议纪要助手"
 适合：方向有阻力、范围失控、知道当前方案不对但不知道应该往哪里收敛。
 
 Skill 会先判断阻力来自证据、表达、资源还是方向本身，再给出下一步。
+
+### Usage Review · 交付评审
+
+适合需求已经定了、要把交付物交给别人用的时候：接收者拿到它要做什么？现有证据够不够支持交付？关键一步失败时还能怎么办？
+
+> “管理员能导出文件，访客怎么取件？”
+
+→ [交付示例](examples/recipient-handoff.md)。纯文字润色或排版不触发产品判断。
+
+---
+
+## 和其他 PRD 类 Skill 的区别
+
+| | PRD 生成 / PRD 评审类 Skill | Product Judgment |
+|---|---|---|
+| 什么时候用 | PRD 要写或已写完 | 写 PRD 之前 |
+| 回答的问题 | 文档写得全不全、清不清楚 | 这个需求值不值得做 |
+| 输出 | PRD 文本或修改意见 | 判决 + 证据等级 + 下一步验证动作 |
+| 依据 | 模板和检查清单 | 用户价值公式、证据等级、失败预演 |
+
+两类可以串起来用：先用 Product Judgment 判断，判决为 BUILD 后再写 PRD。
 
 ---
 
@@ -242,6 +263,4 @@ Apache-2.0 · [LICENSE](LICENSE)
 
 ---
 
-作者的其他项目：[KeyPulse](https://github.com/Longfellow1/keypulse)（面向 AI Agent、经 MCP 提供的本地记忆层）· [CorpusFlow](https://github.com/Longfellow1/CorpusFlow)（面向 LLM 微调与评测数据的语料工作台）
-
-使用评审示例：管理员能导出文件，访客如何取件？见 [交付示例](examples/recipient-handoff.md)。纯文字润色或排版不触发产品判断。
+作者的其他项目：[Penpal](https://github.com/Longfellow1/penpal)（所有 AI 共用的本地记忆层，经 MCP 提供给 Claude Code、Codex 和 Cursor）· [CorpusFlow](https://github.com/Longfellow1/CorpusFlow)（面向 LLM 微调与评测数据的语料工作台）
